@@ -13,7 +13,7 @@ const ChairmanMessage = () => {
           transition={{ duration: 0.75, ease: 'easeOut' }}
         >
           <img
-            src="/images/about/rahul-papal-chairman-md.jpg"
+            src="/images/about/rahul-papal-chairman-md.webp"
             alt="Rahul Papal, Chairman and Managing Director of R S PAPAL GROUP"
             className="h-full min-h-[360px] w-full object-cover object-center lg:order-2 lg:min-h-[560px]"
           />

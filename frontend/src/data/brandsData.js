@@ -18,7 +18,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#EFE6D0]',
     },
     logo: 'LK',
-    logoImage: '/brands/ladachi-kulfi.png',
+    logoImage: '/brands/ladachi-kulfi.webp',
     themeColor: '#A90051',
   },
   {
@@ -34,7 +34,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#EFE6D0]',
     },
     logo: 'GM',
-    logoImage: '/brands/gauraai.png',
+    logoImage: '/brands/gauraai.webp',
     themeColor: '#00574D',
   },
   {
@@ -50,7 +50,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#F2E9D6]',
     },
     logo: 'TP',
-    logoImage: '/brands/tiparii.png',
+    logoImage: '/brands/tiparii.webp',
     themeColor: '#087E97',
   },
   {
@@ -66,7 +66,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#E8E5DD]',
     },
     logo: 'B+',
-    logoImage: '/brands/brand-plus.png',
+    logoImage: '/brands/brand-plus.webp',
     themeColor: '#8C682F',
   },
   {
@@ -82,7 +82,7 @@ export const brands = [
       gradient: 'from-[#F4F2EC] via-[#FFFFFF] to-[#E8E5DD]',
     },
     logo: 'SI',
-    logoImage: '/brands/speedo.png',
+    logoImage: '/brands/speedo.webp',
     themeColor: '#5E5891',
   },
   {
@@ -98,7 +98,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#F1E8D2]',
     },
     logo: 'WD',
-    logoImage: '/brands/woodley.png',
+    logoImage: '/brands/woodley.webp',
     themeColor: '#614621',
   },
   {
@@ -114,7 +114,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#E8E5DD]',
     },
     logo: 'AS',
-    logoImage: '/brands/asha-upahar-gruh.png',
+    logoImage: '/brands/asha-upahar-gruh.webp',
     themeColor: '#382A28',
   },
   {
@@ -145,7 +145,7 @@ export const brands = [
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#E8E5DD]',
     },
     logo: 'MS',
-    logoImage: '/brands/mahalaxmi-services.png',
+    logoImage: '/brands/mahalaxmi-services.webp',
     themeColor: '#6B4B16',
   },
 ]

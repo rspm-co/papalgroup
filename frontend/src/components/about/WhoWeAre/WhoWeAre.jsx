@@ -36,7 +36,7 @@ const WhoWeAre = () => {
             <div className="pointer-events-none absolute inset-8 rounded-[24px] border border-[rgba(255,255,255,0.72)] bg-[rgba(255,255,255,0.28)] backdrop-blur-sm" aria-hidden="true" />
             <div className="relative flex flex-1 items-center justify-center">
               <img
-                src="/brands/ladachi-kulfi.png"
+                src="/brands/ladachi-kulfi.webp"
                 alt="Ladachi Kulfi logo"
                 className="h-44 w-44 object-contain sm:h-60 sm:w-60"
                 width="240"

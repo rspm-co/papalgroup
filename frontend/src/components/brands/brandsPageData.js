@@ -21,7 +21,7 @@ export const brandsPortfolio = [
     category: 'Kulfi',
     website: 'https://ladachikulfi.com',
     logo: 'LK',
-    logoImage: '/brands/ladachi-kulfi.png',
+    logoImage: '/brands/ladachi-kulfi.webp',
     heroImage: {
       alt: 'Ladachi Kulfi brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#EFE6D0]',
@@ -38,7 +38,7 @@ export const brandsPortfolio = [
     category: 'Modak',
     website: 'https://gauraai.co',
     logo: 'GM',
-    logoImage: '/brands/gauraai-brand-page.png',
+    logoImage: '/brands/gauraai-brand-page.webp',
     heroImage: {
       alt: 'Ladachi Kulfi brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#EFE6D0]',
@@ -55,7 +55,7 @@ export const brandsPortfolio = [
     category: 'Ice Cream',
     website: 'https://beta.tiparii.com',
     logo: 'TP',
-    logoImage: '/brands/tiparii.png',
+    logoImage: '/brands/tiparii.webp',
     heroImage: {
       alt: 'Tiparii brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#F2E9D6]',
@@ -72,7 +72,7 @@ export const brandsPortfolio = [
     category: 'Premium Ice Cream',
     website: '#',
     logo: 'WD',
-    logoImage: '/brands/woodley.png',
+    logoImage: '/brands/woodley.webp',
     heroImage: {
       alt: 'Woodley brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#F1E8D2]',
@@ -89,7 +89,7 @@ export const brandsPortfolio = [
     category: 'Brand Solutions',
     website: 'https://brandplus.papalgroup.com',
     logo: 'B+',
-    logoImage: '/brands/brand-plus.png',
+    logoImage: '/brands/brand-plus.webp',
     heroImage: {
       alt: 'Brand Plus brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#E8E5DD]',
@@ -106,7 +106,7 @@ export const brandsPortfolio = [
     category: 'Telecom',
     website: 'https://speedo.papalgroup.com',
     logo: 'SI',
-    logoImage: '/brands/speedo.png',
+    logoImage: '/brands/speedo.webp',
     heroImage: {
       alt: 'Speedo Internet brand visual placeholder',
       gradient: 'from-[#F4F2EC] via-[#FFFFFF] to-[#E8E5DD]',
@@ -123,7 +123,7 @@ export const brandsPortfolio = [
     category: 'Services',
     website: '#',
     logo: 'MS',
-    logoImage: '/brands/mahalaxmi-services.png',
+    logoImage: '/brands/mahalaxmi-services.webp',
     heroImage: {
       alt: 'Mahalaxmi Services brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#E8E5DD]',
@@ -156,7 +156,7 @@ export const brandsPortfolio = [
     category: 'Food',
     website: '#',
     logo: 'AS',
-    logoImage: '/brands/asha-upahar-gruh.png',
+    logoImage: '/brands/asha-upahar-gruh.webp',
     heroImage: {
       alt: 'Asha brand visual placeholder',
       gradient: 'from-[#FAFAF8] via-[#FFFFFF] to-[#E8E5DD]',

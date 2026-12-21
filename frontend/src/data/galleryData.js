@@ -28,7 +28,7 @@ export const galleryItems = [
     description: 'The Tiparii team and guests at the cart opening ceremony.',
     category: 'Events',
     image: {
-      src: '/images/gallery/cart-opening-ceremony.png',
+      src: '/images/gallery/cart-opening-ceremony.webp',
       alt: 'Tiparii team and guests gathered for the cart opening ceremony',
     },
   },
@@ -39,7 +39,7 @@ export const galleryItems = [
       'A family portrait shared as part of the Papal Group journey.',
     category: 'Corporate',
     image: {
-      src: '/images/gallery/family-moment.jpeg',
+      src: '/images/gallery/family-moment.webp',
       alt: 'Family moment with R S PAPAL GROUP leadership',
     },
     date: 'August 2026',
@@ -51,7 +51,7 @@ export const galleryItems = [
       'Celebrating a refrigerated delivery vehicle with a garlanded vehicle and guests.',
     category: 'Events',
     image: {
-      src: '/images/gallery/delivery-launch.jpeg',
+      src: '/images/gallery/delivery-launch.webp',
       alt: 'Franchise delivery vehicle launch',
     },
     date: 'August 2026',
@@ -63,7 +63,7 @@ export const galleryItems = [
       'Papal Group’s Ladachi Kulfi adopted Raireshwar Temple as part of its community initiative.',
     category: 'CSR',
     image: {
-      src: '/images/gallery/raireshwar-temple-csr.png',
+      src: '/images/gallery/raireshwar-temple-csr.webp',
       alt: 'Ladachi Kulfi Raireshwar Temple adoption community initiative',
     },
     date: 'August 2026',
@@ -75,7 +75,7 @@ export const galleryItems = [
       'A group portrait of the team and guests at a gathering.',
     category: 'Team',
     image: {
-      src: '/images/gallery/annual-gathering.jpeg',
+      src: '/images/gallery/annual-gathering.webp',
       alt: 'Annual gathering with the R S PAPAL GROUP team',
     },
     date: 'August 2026',
@@ -87,7 +87,7 @@ export const galleryItems = [
       'A formal group portrait of the Papal Group team.',
     category: 'Team',
     image: {
-      src: '/images/gallery/leadership-team.jpeg',
+      src: '/images/gallery/leadership-team.webp',
       alt: 'Leadership and team portrait',
     },
     date: 'August 2026',
@@ -99,7 +99,7 @@ export const galleryItems = [
       'Marathi television coverage featuring Ladachi Kulfi.',
     category: 'Media',
     image: {
-      src: '/images/gallery/media-coverage-feature.png',
+      src: '/images/gallery/media-coverage-feature.webp',
       alt: 'Marathi television media coverage featuring Ladachi Kulfi',
     },
     date: 'August 2026',
@@ -111,7 +111,7 @@ export const galleryItems = [
       'A presentation and felicitation moment with guests on stage.',
     category: 'Awards',
     image: {
-      src: '/images/gallery/recognition-event.jpeg',
+      src: '/images/gallery/recognition-event.webp',
       alt: 'Recognition event with business partners',
     },
     date: 'August 2026',
@@ -123,7 +123,7 @@ export const galleryItems = [
       'A cake-cutting celebration at the annual get-together.',
     category: 'Events',
     image: {
-      src: '/images/gallery/annual-get-together.jpeg',
+      src: '/images/gallery/annual-get-together.webp',
       alt: 'Annual get-together and celebration',
     },
     date: 'August 2026',
@@ -135,7 +135,7 @@ export const galleryItems = [
       'A guest enjoying Ladachi Kulfi at Hotel Majestique.',
     category: 'Events',
     image: {
-      src: '/images/gallery/ladachi-partner.jpeg',
+      src: '/images/gallery/ladachi-partner.webp',
       alt: 'Guest holding a kulfi beside a representative at Hotel Majestique',
     },
     date: 'August 2026',

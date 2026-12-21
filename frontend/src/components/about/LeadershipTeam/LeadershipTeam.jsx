@@ -5,13 +5,13 @@ const leaders = [
   {
     name: 'Aasha Papal',
     role: 'Director, R S PAPAL GROUP',
-    image: '/images/about/directors/aasha-papal.jpg',
+    image: '/images/about/directors/aasha-papal-jpg.webp',
     message: 'Guiding our people and purpose with care, clarity and conviction.',
   },
   {
     name: 'Akshada R Papal',
     role: 'Director, R S PAPAL GROUP',
-    image: '/images/about/directors/akshada-papal.png',
+    image: '/images/about/directors/akshada-papal.webp',
     message: 'Building thoughtful systems and experiences that move our brands forward.',
   },
 ]

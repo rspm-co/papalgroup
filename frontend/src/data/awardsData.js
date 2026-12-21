@@ -9,7 +9,7 @@ export const awardsFeature = {
   description:
     'A special feature celebrating Ladachi Kulfi and the entrepreneurial journey of R S Papal Group.',
   image: {
-    src: '/images/awards/mahabrand.png',
+    src: '/images/awards/mahabrand.webp',
     alt: 'MahaBrands feature about Ladachi Kulfi and R S Papal Group',
   },
 }

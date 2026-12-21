@@ -85,7 +85,7 @@ const Navbar = () => {
           aria-label={`${siteConfig.name} home`}
         >
           <img
-            src="/brands/rsp-logo.png"
+            src="/brands/rsp-logo.webp"
             alt=""
             className="h-8 w-8 object-contain"
             aria-hidden="true"

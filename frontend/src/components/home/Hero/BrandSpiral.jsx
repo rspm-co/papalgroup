@@ -2,14 +2,14 @@ import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 
 const brands = [
-  { name: 'Mahalaxmi Foods', src: '/brands/spiral/mahalaxmi-foods.png', x: 50, y: 13 },
-  { name: 'Gauraai', src: '/brands/spiral/gauraai.png', href: 'https://gauraai.co', x: 76, y: 24 },
-  { name: 'Asha Upahar Gruh', src: '/brands/spiral/asha-upahar-gruh.png', x: 87, y: 50 },
-  { name: 'Brand Plus', src: '/brands/spiral/brand-plus.png', href: 'https://brandplus.papalgroup.com', x: 76, y: 76 },
-  { name: 'Speedo Internet', src: '/brands/spiral/speedo.png', href: 'https://speedo.papalgroup.com', x: 50, y: 87 },
-  { name: 'Ladachi Kulfi', src: '/brands/spiral/ladachi-kulfi.png', href: 'https://ladachikulfi.com', x: 24, y: 76 },
-  { name: 'Tiparii', src: '/brands/spiral/tiparii.png', href: 'https://beta.tiparii.com', x: 13, y: 50 },
-  { name: 'Woodley', src: '/brands/spiral/woodley.png', x: 24, y: 24 },
+  { name: 'Mahalaxmi Foods', src: '/brands/spiral/mahalaxmi-foods.webp', x: 50, y: 13 },
+  { name: 'Gauraai', src: '/brands/spiral/gauraai.webp', href: 'https://gauraai.co', x: 76, y: 24 },
+  { name: 'Asha Upahar Gruh', src: '/brands/spiral/asha-upahar-gruh.webp', x: 87, y: 50 },
+  { name: 'Brand Plus', src: '/brands/spiral/brand-plus.webp', href: 'https://brandplus.papalgroup.com', x: 76, y: 76 },
+  { name: 'Speedo Internet', src: '/brands/spiral/speedo.webp', href: 'https://speedo.papalgroup.com', x: 50, y: 87 },
+  { name: 'Ladachi Kulfi', src: '/brands/spiral/ladachi-kulfi.webp', href: 'https://ladachikulfi.com', x: 24, y: 76 },
+  { name: 'Tiparii', src: '/brands/spiral/tiparii.webp', href: 'https://beta.tiparii.com', x: 13, y: 50 },
+  { name: 'Woodley', src: '/brands/spiral/woodley.webp', x: 24, y: 24 },
 ]
 
 const stars = [
@@ -72,7 +72,7 @@ const BrandSpiral = () => (
       transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut' }}
     >
       <img
-        src="/brands/spiral/rsp-logo.png"
+        src="/brands/spiral/rsp-logo.webp"
         alt="R S Papal Group"
         className="h-full w-full -translate-x-[1.5%] -translate-y-[1.5%] rounded-full object-cover"
       />
