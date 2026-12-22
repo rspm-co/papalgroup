@@ -2,6 +2,7 @@ import { useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Button, Container, Section } from '../../ui'
 import { routePaths } from '../../../constants/navigation'
+import { officeHoursLabel } from '../../../constants/office'
 
 const AboutCTA = () => {
   const navigate = useNavigate()
@@ -27,6 +28,9 @@ const AboutCTA = () => {
             <p className="mx-auto mt-6 max-w-2xl text-base leading-7 text-[rgba(255,255,255,0.82)] sm:text-lg">
               Connect with R S PAPAL GROUP to explore partnerships, brand
               opportunities and long-term growth.
+            </p>
+            <p className="mt-4 text-sm leading-6 text-[rgba(255,255,255,0.82)]">
+              Office hours: {officeHoursLabel}
             </p>
             <Button
               type="button"

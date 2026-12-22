@@ -37,6 +37,11 @@ const ContactInfo = ({ info }) => {
                 <p className="mt-4 text-xl font-bold leading-8 text-[var(--color-black)]">
                   {value}
                 </p>
+                {label === 'Address' && (
+                  <p className="mt-3 text-sm leading-6 text-[var(--color-gray-600)]">
+                    Office hours: {info.officeHours}
+                  </p>
+                )}
               </Card>
             </motion.div>
           ))}

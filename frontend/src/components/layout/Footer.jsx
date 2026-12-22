@@ -5,6 +5,7 @@ import {
   socialLinks,
 } from '../../constants/navigation'
 import { siteConfig } from '../../constants/site'
+import { officeHoursLabel } from '../../constants/office'
 import { Container } from '../ui'
 
 const FooterLinkList = ({ title, links }) => {
@@ -68,6 +69,9 @@ const Footer = () => {
                 </li>
               ))}
             </ul>
+            <p className="mt-4 text-sm leading-6 text-[rgba(255,255,255,0.72)]">
+              Office hours: {officeHoursLabel}
+            </p>
           </div>
 
           {socialLinks.length > 0 && <div>

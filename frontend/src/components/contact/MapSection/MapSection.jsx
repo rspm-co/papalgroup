@@ -16,10 +16,11 @@ const MapSection = ({ info }) => {
             transition={{ duration: 0.65, ease: 'easeOut' }}
           >
             <div className="absolute inset-8 rounded-[24px] border border-[rgba(187,155,80,0.24)] bg-[rgba(255,255,255,0.42)] backdrop-blur-sm" />
-            <div className="absolute inset-12 flex flex-col items-center justify-center gap-6 text-center">
+            <div className="relative flex min-h-[420px] flex-col items-center justify-center gap-6 p-8 text-center sm:p-12">
               <FiMapPin size={42} className="text-[var(--color-gold)]" aria-hidden="true" />
               <p className="text-xl font-bold text-[var(--color-black)]">{info.corporateOffice}</p>
               <p className="text-sm leading-7">{info.address}</p>
+              <p className="text-sm leading-6">Office hours: {info.officeHours}</p>
               <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(info.address.replace('Regd. Office : ', ''))}`} target="_blank" rel="noopener noreferrer" className="rounded-xl bg-[#111111] px-6 py-3 font-bold text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--color-gold)]">Open in Google Maps</a>
             </div>
           </motion.div>

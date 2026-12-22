@@ -1,3 +1,5 @@
+import { officeHours, officeHoursLabel } from '../../constants/office'
+
 export const contactHero = {
   title: "Let's Connect",
   subtitle:
@@ -7,6 +9,7 @@ export const contactHero = {
 export const contactInfo = {
   corporateOffice: 'R S PAPAL GROUP Head Office',
   address: 'Regd. Office : 101, Lake Breeze S. NO 50/3,Varkhade Nagar, Katraj,Pune 411046.',
+  officeHours: officeHoursLabel,
   phone: '+91 99232 12535',
   email: 'info@papalgroup.com',
   supportEmail: 'admin@papalgroup.com',
@@ -14,7 +17,7 @@ export const contactInfo = {
 }
 
 export const businessHours = [
-  { label: 'Monday - Saturday', value: '10:00 AM - 7:00 PM' },
+  { label: officeHours.days, value: officeHours.time },
   { label: 'Sunday', value: 'Closed' },
 ]
 

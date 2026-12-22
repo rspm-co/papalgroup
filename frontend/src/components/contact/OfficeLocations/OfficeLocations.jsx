@@ -10,6 +10,9 @@ const OfficeLocations = ({ info }) => {
       <p className="mt-4 text-base leading-7 text-[var(--color-gray-600)]">
         {info.address}
       </p>
+      <p className="mt-3 text-sm leading-6 text-[var(--color-gray-600)]">
+        Office hours: {info.officeHours}
+      </p>
       <div className="mt-8 space-y-3 border-l-2 border-[var(--color-gold)] pl-5 text-sm font-medium text-[var(--color-gray-600)]">
         <p>{info.phone}</p>
         <p>{info.email}</p>
